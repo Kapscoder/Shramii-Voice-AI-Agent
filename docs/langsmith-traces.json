@@ -1,0 +1,13 @@
+{
+  "success": {
+    "run_id": "01a2b812-9f08-7130-82ab-5181a911cc72",
+    "url": "https://aws.smith.langchain.com/o/a8673d1d-a628-4704-940d-19c9996abf1f/projects/p/aa835240-f30f-4a7d-9cc3-d947acd0b202/r/01a2b812-9f08-7130-82ab-5181a911cc72?poll=true",
+    "verified_status": "success"
+  },
+  "failed": {
+    "run_id": "01a2b812-a618-777b-9b47-681fb3953552",
+    "url": "https://aws.smith.langchain.com/o/a8673d1d-a628-4704-940d-19c9996abf1f/projects/p/aa835240-f30f-4a7d-9cc3-d947acd0b202/r/01a2b812-a618-777b-9b47-681fb3953552?poll=true",
+    "verified_status": "error"
+  },
+  "model_mode": "groq"
+}

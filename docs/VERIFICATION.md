@@ -1,10 +1,9 @@
-# Verification status
-- Real LangGraph 1.3.6 executed locally with deterministic mock extractor: 11/11 fixture scenarios passed (8 mandatory + 3 bonus).
-- Pytest: 18 passed, including concurrency, uniqueness against SQLite, idempotency, error paths, API routes and RAG, verified by actual test output.
-- Local FastAPI/uvicorn started and returned HTTP 200 for /api/state. A headless browser capture was blocked by the cloud environment's unavailable Chromium binary. Browser UI source and backend API tests included.
-- PostgreSQL adapter and uniqueness constraint are implemented; embedded PostgreSQL launch was blocked by the execution environment's Unix socket restriction. Real PostgreSQL/MongoDB integration needs your local Docker Compose smoke test. MongoDB client code supplied; the local JSON document is an actual generated fixture artifact, not a real MongoDB query result.
-- LangChain/Groq structured output adapter is implemented; actual external LLM calls require a user-supplied key. LangSmith trace runner requires the user's own account/key. No traces or usage claims are fabricated.
-- 10 JSONL pairs validated; integration plan confirmed one PDF page.
-`n- Windows Python 3.13.9: all 18 pytest checks passed. Actual local browser loaded and Hindi confirmation UI showed PASS. Local API cancellation case passed; 09:00 waitlist allocation verified. Docker Desktop and CLI not installed on this PC.
+# Verification status (December 27, 2026)
 
-- Hosted run: Neon PostgreSQL + MongoDB Atlas, 11 of 11 fixture scenarios passed; eight persisted human handoffs, actual PostgreSQL unique constraint rejected a duplicate slot. Evidence saved in hosted-db-verification.json and hosted-mongo-example.json. Groq and LangSmith live runs remain pending.
+- Real LangGraph executed locally with deterministic mock extractor: 11/11 fixture scenarios passed (8 mandatory + 3 bonus).
+- Windows Python 3.13.9: 18 pytest checks passed, including concurrency, uniqueness, idempotency, error paths, API routes and RAG. Regression rerun after enabling live keys also passed.
+- Local FastAPI/uvicorn dashboard works; Hindi mock confirmation UI showed PASS.
+- Neon PostgreSQL + MongoDB Atlas: 11/11 hosted fixture scenarios passed; eight persisted human handoffs. PostgreSQL rejected a duplicate technician/date/slot via its actual unique constraint. Evidence: hosted-db-verification.json and hosted-mongo-example.json.
+- Groq live model openai/gpt-oss-20b: English and Hindi structured extraction both passed. One genuine HTTP 200 Hindi confirmation then succeeded through the live dashboard, using both hosted stores. Evidence: live-ai-verification.json.
+- LangSmith: verified one successful real Groq confirmation trace and one actual failed invalid-visit trace via read-back from the AWS regional LangSmith API. See langsmith-traces.json; the URLs are private to the workspace until explicitly shared. All inputs are synthetic.
+- 10 JSONL pairs validated; integration plan confirmed one PDF page. No real calls, customer data, or credentials committed.

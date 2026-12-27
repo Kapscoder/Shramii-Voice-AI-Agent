@@ -56,11 +56,11 @@ RAG retrieves a matching FAQ record from data/faq.json using transparent keyword
 
 ## 4. Real LangSmith traces
 
-Use your own LangSmith account: https://smith.langchain.com/. Set LANGSMITH_TRACING=true, LANGSMITH_API_KEY and optional LANGSMITH_PROJECT in .env. Only synthetic data is sent. Run:
+Use your own LangSmith account: https://smith.langchain.com/. Set LANGSMITH_TRACING=true, LANGSMITH_API_KEY and optional LANGSMITH_PROJECT in .env. Set LANGSMITH_ENDPOINT to the API host for your account region (for example https://aws.api.smith.langchain.com for an AWS LangSmith workspace). Only synthetic data is sent. Run:
 
     python -m scripts.trace_demo
 
-This executes a successful graph and an intentionally failed graph with an invalid visit ID, prints actual trace links and writes docs/langsmith-traces.json. Open the links and confirm they uploaded. Share authorized public trace links/screenshots with reviewer. Without a key, the script exits rather than fabricating results. A handled business handoff (case 7) is separate from a software exception.
+This executes a successful graph and an intentionally failed graph with an invalid visit ID, prints actual trace links and writes docs/langsmith-traces.json. The runner reads both completed traces back from LangSmith and verifies their success/error status. Share authorized public trace links/screenshots with reviewer. Without a key, the script exits rather than fabricating results. A handled business handoff (case 7) is separate from a software exception.
 
 ## 5. Agent workflow
 See docs/architecture.svg.
@@ -82,7 +82,7 @@ docs/test-results.json and docs/pytest-results.txt contain actual local test res
 - scripts/trace_demo.py: real trace generation after configuring account.
 - docs/PLAN.md: rubric map.
 
-Before submitting, verify actual DB mode on your computer, run Groq mode with your key, generate two real LangSmith traces, publish a repo with source only, and link the demo video. Exclude .env, .venv, .runtime and keys. Nothing is submitted automatically.
+Hosted database, Groq, and LangSmith verification were completed on December 27, 2026. Before submitting, publish a repo with source only, link the demo video, and explicitly share the two trace URLs or screenshots. Exclude .env, .venv, .runtime and keys. Nothing is submitted automatically.
 
 ## Production gaps
 Text simulation is not telephony. No speech, operator auth, signed webhooks, continuous retries, location routing or variable-duration overlap. The unique constraint protects fixed slots; variable durations require time-range constraints. Local document mode is single-process only. For production use typed dates and timezone-aware business-day logic; the demo uses ISO dates and Asia/Kolkata tomorrow. No real model credentials are embedded. See the integration plan.
@@ -93,3 +93,7 @@ References: [LangGraph](https://docs.langchain.com/oss/python/langgraph/use-grap
 Use your own Neon PostgreSQL connection URI and MongoDB Atlas driver URI in .env. Set STORE_MODE=db, keep MONGO_DB=voice_agent. Use a new project for each provider; restrict Atlas network access to your current IP. The free-tier accounts were configured without changing existing projects. No credentials are committed.
 
 On December 27, 2026, all 11 real hosted fixtures passed, including all eight mandatory cases. PostgreSQL rejected an attempted duplicate booking via the actual unique constraint; MongoDB returned eight handoff documents. See docs/hosted-db-verification.json and docs/hosted-mongo-example.json for genuine, synthetic-data evidence. Local tests still pass independently.
+
+## Live end-to-end evidence
+
+The hosted dashboard returned HTTP 200 for a Hindi confirmation using real LangChain/Groq extraction, PostgreSQL and MongoDB. See `docs/live-ai-verification.json`; `docs/langsmith-traces.json` records both read-back verified traces. Traces contain fictional data only. The demo video covers the independent mock fixture workflow.

@@ -1,0 +1,17 @@
+{
+  "verified_at": "2026-12-27T15:18:39.776486+00:00",
+  "synthetic_data": true,
+  "http_status": 200,
+  "storage": "db",
+  "model": "groq",
+  "language": "Hindi",
+  "visit_id": "2026-12-28-V09",
+  "decision": "confirmed",
+  "extraction_source": "LangChain / Groq",
+  "audit_saved": true,
+  "slot": "14:00",
+  "event_id": "a7453b41-3800-4254-841d-7366e1eb56f0",
+  "regression_tests": 18,
+  "english_extraction": "passed",
+  "hindi_extraction": "passed"
+}
