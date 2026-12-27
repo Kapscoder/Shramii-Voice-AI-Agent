@@ -1,0 +1,4 @@
+*.pdf binary
+*.mp4 binary
+*.bat text eol=crlf
+*.sh text eol=lf
