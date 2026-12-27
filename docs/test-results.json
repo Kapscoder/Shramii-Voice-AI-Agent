@@ -1,0 +1,90 @@
+[
+  {
+    "case": 1,
+    "name": "Wrong key",
+    "expected": "invalid_key",
+    "actual": "invalid_key",
+    "pass": true,
+    "reason": "Invalid key; explain 1/2/3 and route to human if input remains invalid."
+  },
+  {
+    "case": 2,
+    "name": "No answer",
+    "expected": "no_answer",
+    "actual": "no_answer",
+    "pass": true,
+    "reason": "No response; retain current slot and queue a retry or human review."
+  },
+  {
+    "case": 3,
+    "name": "Contradictory confirmation",
+    "expected": "conflicting_response",
+    "actual": "conflicting_response",
+    "pass": true,
+    "reason": "Confirmation contradicted by customer; clarify cancellation or reschedule before freeing slot."
+  },
+  {
+    "case": 4,
+    "name": "Ambiguous time",
+    "expected": "ambiguous",
+    "actual": "ambiguous",
+    "pass": true,
+    "reason": "Preferred time is unclear; clarify an exact slot before changing booking."
+  },
+  {
+    "case": 5,
+    "name": "Full requested slot",
+    "expected": "slot_full",
+    "actual": "slot_full",
+    "pass": true,
+    "reason": "Requested slot is fully booked; original booking retained. Offer alternatives."
+  },
+  {
+    "case": 6,
+    "name": "Burning smell",
+    "expected": "urgent_handoff",
+    "actual": "urgent_handoff",
+    "pass": true,
+    "reason": "Possible safety hazard. Stop using appliance if safe; urgent qualified assistance needed."
+  },
+  {
+    "case": 7,
+    "name": "Unknown repair price",
+    "expected": "faq_handoff",
+    "actual": "faq_handoff",
+    "pass": true,
+    "reason": "Question not answered by verified FAQ; human must respond. Existing slot retained."
+  },
+  {
+    "case": 8,
+    "name": "Do not call again",
+    "expected": "do_not_call",
+    "actual": "do_not_call",
+    "pass": true,
+    "reason": "Opt-out saved. Do not contact again; human reviews existing booking without automated calling."
+  },
+  {
+    "case": 9,
+    "name": "Hindi confirmation",
+    "expected": "confirmed",
+    "actual": "confirmed",
+    "pass": true,
+    "reason": "Confirmed the existing technician and time slot with details."
+  },
+  {
+    "case": 10,
+    "name": "Cancellation and waitlist",
+    "expected": "cancelled",
+    "actual": "cancelled",
+    "pass": true,
+    "reason": "Explicit cancellation; released existing slot."
+  },
+  {
+    "case": 11,
+    "name": "Successful reschedule",
+    "expected": "rescheduled",
+    "actual": "rescheduled",
+    "pass": true,
+    "reason": "New slot secured atomically; old slot released."
+  }
+]

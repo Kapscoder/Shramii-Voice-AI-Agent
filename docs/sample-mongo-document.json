@@ -1,0 +1,68 @@
+{
+  "_id": "example-event",
+  "visit_id": "2026-12-28-V07",
+  "key": "1",
+  "transcript": [
+    {
+      "speaker": "agent",
+      "message": "Press 1 to confirm tomorrow's visit, 2 to cancel, 3 to reschedule."
+    },
+    {
+      "speaker": "customer",
+      "message": "1"
+    },
+    {
+      "speaker": "agent",
+      "message": "Thank you for confirming. Please share details."
+    },
+    {
+      "speaker": "agent",
+      "message": "Please tell me the appliance problem, address landmark and preferred exact time (09:00, 11:00, 14:00, 16:00). Hindi or English is fine."
+    },
+    {
+      "speaker": "customer",
+      "message": "How much will the repair cost?"
+    },
+    {
+      "speaker": "agent",
+      "message": "I don't have that information in our FAQ or price list. A human will follow up."
+    },
+    {
+      "speaker": "agent",
+      "message": "Question not answered by verified FAQ; human must respond. Existing slot retained."
+    },
+    {
+      "speaker": "system",
+      "message": "Queued for human review: faq_handoff"
+    }
+  ],
+  "extracted_json": {
+    "problem": null,
+    "landmark": null,
+    "preferred_slot": null,
+    "intent": "proceed",
+    "urgent": false,
+    "ambiguous": false,
+    "question": "How much will the repair cost?"
+  },
+  "extraction_source": "deterministic mock",
+  "faq_answer": {
+    "found": false,
+    "source": null,
+    "answer": "I don't have that information in our FAQ or price list. A human will follow up."
+  },
+  "decision": {
+    "action": "faq_handoff",
+    "reason": "Question not answered by verified FAQ; human must respond. Existing slot retained.",
+    "handoff": true,
+    "visit_id": "2026-12-28-V07",
+    "slot": "14:00",
+    "technician_id": "T01",
+    "waitlist_allocation": null,
+    "alternatives": []
+  },
+  "decision_log": [
+    "faq_handoff",
+    "Question not answered by verified FAQ; human must respond. Existing slot retained."
+  ]
+}

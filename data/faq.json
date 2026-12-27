@@ -1,0 +1,7 @@
+[
+ {"id":"F01","question":"What is the inspection/visit fee?","keywords":["inspection fee","visit fee","visiting charge","inspection charge","जांच शुल्क","विजिट चार्ज"],"answer":"The mock inspection/visit fee is ₹199. This is not the appliance repair price."},
+ {"id":"F02","question":"What payment methods are accepted?","keywords":["payment","pay by","upi","cash","भुगतान","पेमेंट"],"answer":"Our mock service accepts cash and UPI after the visit."},
+ {"id":"F03","question":"What time slots are available?","keywords":["time slots","available slots","अवailable","समय स्लॉट","टाइम स्लॉट"],"answer":"Our visit windows start at 09:00, 11:00, 14:00 and 16:00, subject to technician availability."},
+ {"id":"F04","question":"Can I cancel a booking?","keywords":["cancellation policy","cancel policy","रद्द करने का नियम"],"answer":"A confirmed cancellation releases the existing appointment. Rescheduling keeps the old appointment until a new slot is secured."},
+ {"id":"F05","question":"What if my appliance is unsafe?","keywords":["safety policy","unsafe appliance","सुरक्षा नियम"],"answer":"Stop using the appliance if safe to do so and seek qualified assistance. Urgent safety issues are escalated to a human."}
+]
