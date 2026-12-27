@@ -6,3 +6,5 @@
 - LangChain/Groq structured output adapter is implemented; actual external LLM calls require a user-supplied key. LangSmith trace runner requires the user's own account/key. No traces or usage claims are fabricated.
 - 10 JSONL pairs validated; integration plan confirmed one PDF page.
 `n- Windows Python 3.13.9: all 18 pytest checks passed. Actual local browser loaded and Hindi confirmation UI showed PASS. Local API cancellation case passed; 09:00 waitlist allocation verified. Docker Desktop and CLI not installed on this PC.
+
+- Hosted run: Neon PostgreSQL + MongoDB Atlas, 11 of 11 fixture scenarios passed; eight persisted human handoffs, actual PostgreSQL unique constraint rejected a duplicate slot. Evidence saved in hosted-db-verification.json and hosted-mongo-example.json. Groq and LangSmith live runs remain pending.

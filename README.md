@@ -88,3 +88,8 @@ Before submitting, verify actual DB mode on your computer, run Groq mode with yo
 Text simulation is not telephony. No speech, operator auth, signed webhooks, continuous retries, location routing or variable-duration overlap. The unique constraint protects fixed slots; variable durations require time-range constraints. Local document mode is single-process only. For production use typed dates and timezone-aware business-day logic; the demo uses ISO dates and Asia/Kolkata tomorrow. No real model credentials are embedded. See the integration plan.
 
 References: [LangGraph](https://docs.langchain.com/oss/python/langgraph/use-graph-api), [LangChain ChatGroq](https://docs.langchain.com/oss/python/integrations/chat/groq), [LangSmith tracing](https://docs.langchain.com/langsmith/conditional-tracing).
+
+## Hosted database verification (Neon + Atlas)
+Use your own Neon PostgreSQL connection URI and MongoDB Atlas driver URI in .env. Set STORE_MODE=db, keep MONGO_DB=voice_agent. Use a new project for each provider; restrict Atlas network access to your current IP. The free-tier accounts were configured without changing existing projects. No credentials are committed.
+
+On December 27, 2026, all 11 real hosted fixtures passed, including all eight mandatory cases. PostgreSQL rejected an attempted duplicate booking via the actual unique constraint; MongoDB returned eight handoff documents. See docs/hosted-db-verification.json and docs/hosted-mongo-example.json for genuine, synthetic-data evidence. Local tests still pass independently.

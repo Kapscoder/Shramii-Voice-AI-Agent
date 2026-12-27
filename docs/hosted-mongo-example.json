@@ -1,0 +1,52 @@
+{
+  "_id": "hosted-6a427f56-799f-4488-a675-aef9847e7751",
+  "visit_id": "2026-12-28-V01",
+  "key": "7",
+  "transcript": [
+    {
+      "speaker": "agent",
+      "message": "Press 1 to confirm tomorrow's visit, 2 to cancel, 3 to reschedule."
+    },
+    {
+      "speaker": "customer",
+      "message": "7"
+    },
+    {
+      "speaker": "agent",
+      "message": "Invalid key. Press 1, 2 or 3."
+    },
+    {
+      "speaker": "agent",
+      "message": "Invalid key; explain 1/2/3 and route to human if input remains invalid."
+    },
+    {
+      "speaker": "system",
+      "message": "Queued for human review: invalid_key"
+    }
+  ],
+  "extracted_json": {
+    "problem": null,
+    "landmark": null,
+    "preferred_slot": null,
+    "intent": "proceed",
+    "urgent": false,
+    "ambiguous": false,
+    "question": null
+  },
+  "extraction_source": "calling guard",
+  "faq_answer": null,
+  "decision": {
+    "action": "invalid_key",
+    "reason": "Invalid key; explain 1/2/3 and route to human if input remains invalid.",
+    "handoff": true,
+    "visit_id": "2026-12-28-V01",
+    "slot": "09:00",
+    "technician_id": "T01",
+    "waitlist_allocation": null,
+    "alternatives": []
+  },
+  "decision_log": [
+    "invalid_key",
+    "Invalid key; explain 1/2/3 and route to human if input remains invalid."
+  ]
+}

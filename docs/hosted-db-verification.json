@@ -1,0 +1,190 @@
+{
+  "mode": "hosted PostgreSQL and MongoDB; mock model",
+  "date": "2026-12-28",
+  "seed": {
+    "appointments": 10,
+    "waiting": 4
+  },
+  "cases": [
+    {
+      "case": 1,
+      "expected": "invalid_key",
+      "actual": "invalid_key",
+      "audit_saved": true,
+      "pass": true
+    },
+    {
+      "case": 2,
+      "expected": "no_answer",
+      "actual": "no_answer",
+      "audit_saved": true,
+      "pass": true
+    },
+    {
+      "case": 3,
+      "expected": "conflicting_response",
+      "actual": "conflicting_response",
+      "audit_saved": true,
+      "pass": true
+    },
+    {
+      "case": 4,
+      "expected": "ambiguous",
+      "actual": "ambiguous",
+      "audit_saved": true,
+      "pass": true
+    },
+    {
+      "case": 5,
+      "expected": "slot_full",
+      "actual": "slot_full",
+      "audit_saved": true,
+      "pass": true
+    },
+    {
+      "case": 6,
+      "expected": "urgent_handoff",
+      "actual": "urgent_handoff",
+      "audit_saved": true,
+      "pass": true
+    },
+    {
+      "case": 7,
+      "expected": "faq_handoff",
+      "actual": "faq_handoff",
+      "audit_saved": true,
+      "pass": true
+    },
+    {
+      "case": 8,
+      "expected": "do_not_call",
+      "actual": "do_not_call",
+      "audit_saved": true,
+      "pass": true
+    },
+    {
+      "case": 9,
+      "expected": "confirmed",
+      "actual": "confirmed",
+      "audit_saved": true,
+      "pass": true
+    },
+    {
+      "case": 10,
+      "expected": "cancelled",
+      "actual": "cancelled",
+      "audit_saved": true,
+      "pass": true
+    },
+    {
+      "case": 11,
+      "expected": "rescheduled",
+      "actual": "rescheduled",
+      "audit_saved": true,
+      "pass": true
+    }
+  ],
+  "actual_mongo_handoff_count": 8,
+  "postgres_unique_constraint_rejected_duplicate": true,
+  "final_schedule": [
+    {
+      "technician_id": "T01",
+      "technician": "Technician A",
+      "slot": "09:00",
+      "visit_id": "2026-12-28-A01",
+      "customer": "Nisha",
+      "status": "pending",
+      "problem": "Fridge not cooling"
+    },
+    {
+      "technician_id": "T01",
+      "technician": "Technician A",
+      "slot": "11:00",
+      "visit_id": "2026-12-28-A02",
+      "customer": "Arjun",
+      "status": "pending",
+      "problem": "Washer leaking"
+    },
+    {
+      "technician_id": "T01",
+      "technician": "Technician A",
+      "slot": "14:00",
+      "visit_id": "2026-12-28-V07",
+      "customer": "Dev",
+      "status": "human",
+      "problem": "Pending appliance details"
+    },
+    {
+      "technician_id": "T01",
+      "technician": "Technician A",
+      "slot": "16:00",
+      "visit_id": "2026-12-28-V10",
+      "customer": "Sana",
+      "status": "pending",
+      "problem": "Pending appliance details"
+    },
+    {
+      "technician_id": "T02",
+      "technician": "Technician B",
+      "slot": "09:00",
+      "visit_id": "2026-12-28-V02",
+      "customer": "Meera",
+      "status": "human",
+      "problem": "Pending appliance details"
+    },
+    {
+      "technician_id": "T02",
+      "technician": "Technician B",
+      "slot": "11:00",
+      "visit_id": "2026-12-28-V05",
+      "customer": "Rohan",
+      "status": "human",
+      "problem": "Pending appliance details"
+    },
+    {
+      "technician_id": "T02",
+      "technician": "Technician B",
+      "slot": "14:00",
+      "visit_id": "2026-12-28-V08",
+      "customer": "Tara",
+      "status": "human",
+      "problem": "Pending appliance details"
+    },
+    {
+      "technician_id": "T02",
+      "technician": "Technician B",
+      "slot": "16:00",
+      "visit_id": "2026-12-28-V04",
+      "customer": "Isha",
+      "status": "rescheduled",
+      "problem": "washing machine leaking"
+    },
+    {
+      "technician_id": "T03",
+      "technician": "Technician C",
+      "slot": "09:00",
+      "visit_id": "2026-12-28-V03",
+      "customer": "Kabir",
+      "status": "human",
+      "problem": "Pending appliance details"
+    },
+    {
+      "technician_id": "T03",
+      "technician": "Technician C",
+      "slot": "11:00",
+      "visit_id": "2026-12-28-V06",
+      "customer": "Anaya",
+      "status": "human",
+      "problem": "Pending appliance details"
+    },
+    {
+      "technician_id": "T03",
+      "technician": "Technician C",
+      "slot": "14:00",
+      "visit_id": "2026-12-28-V09",
+      "customer": "Vihaan",
+      "status": "confirmed",
+      "problem": "फ्रिज ठंडा नहीं हो रहा"
+    }
+  ]
+}
